@@ -1,8 +1,8 @@
 # Bloch Analysis of Wave Frequencies in a Periodic Elastic Medium
 
-**Author:** Jerry Hui
-**Supervisor:** Luke Bennetts
-**Institution:** University of Melbourne, Applied Mathematics Department
+**Author:** Jerry Hui<br>
+**Supervisor:** Luke Bennetts<br>
+**Institution:** University of Melbourne, Applied Mathematics Department<br>
 **Contact:** jerryh@student.unimelb.au
 
 ## About
