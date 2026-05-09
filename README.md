@@ -3,7 +3,7 @@
 **Author:** Jerry Hui<br>
 **Supervisor:** Luke Bennetts<br>
 **Institution:** University of Melbourne, Applied Mathematics Department<br>
-**Contact:** jerryh@student.unimelb.au
+
 
 ## About
 
